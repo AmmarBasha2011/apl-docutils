@@ -24,7 +24,7 @@ pip install docutils
 
 ## الكلمات اللي بتضيفها
 
-**2389 عنصراً عربياً** (الدوال: 2352، الثوابت: 37).
+**2382 عنصراً عربياً** (الدوال: 2346، الثوابت: 36).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -449,8 +449,6 @@ pip install docutils
 | `دوك_يوتيلز_ترانسفورمس_ريفيرينسيس_سيتاتيون_ريفيرينسيس` | `docutils.transforms.references.CitationReferences` | دالة |
 | `دوك_يوتيلز_ترانسفورمس_ريفيرينسيس_سيتاتيون_ريفيرينسيس_ابلي` | `docutils.transforms.references.CitationReferences.apply` | دالة |
 | `دوك_يوتيلز_ترانسفورمس_ريفيرينسيس_سيركولار_سوبستيتوتيون_ديفينيتيون_خطأ` | `docutils.transforms.references.CircularSubstitutionDefinitionError` | دالة |
-| `دوك_يوتيلز_ترانسفورمس_ريفيرينسيس_سيكتيون_I_دس` | `docutils.transforms.references.SectionIDs` | دالة |
-| `دوك_يوتيلز_ترانسفورمس_ريفيرينسيس_سيكتيون_I_دس_ابلي` | `docutils.transforms.references.SectionIDs.apply` | دالة |
 | `دوك_يوتيلز_ترانسفورمس_ريفيرينسيس_فوتنوتيس` | `docutils.transforms.references.Footnotes` | دالة |
 | `دوك_يوتيلز_ترانسفورمس_ريفيرينسيس_فوتنوتيس_ابلي` | `docutils.transforms.references.Footnotes.apply` | دالة |
 | `دوك_يوتيلز_ترانسفورمس_ريفيرينسيس_فوتنوتيس_رقم_فوتنوت_ريفيرينسيس` | `docutils.transforms.references.Footnotes.number_footnote_references` | دالة |
@@ -493,7 +491,6 @@ pip install docutils
 | `دوك_يوتيلز_ترانسفورمس_ميسك_ترانسيتيونس` | `docutils.transforms.misc.Transitions` | دالة |
 | `دوك_يوتيلز_ترانسفورمس_ميسك_ترانسيتيونس_ابلي` | `docutils.transforms.misc.Transitions.apply` | دالة |
 | `دوك_يوتيلز_ترانسفورمس_ميسك_ترانسيتيونس_فيسيت_ترانسيتيون` | `docutils.transforms.misc.Transitions.visit_transition` | دالة |
-| `دوك_يوتيلز_ترانسفورمس_ميسك_ترانسيتيونس_وارن` | `docutils.transforms.misc.Transitions.warn` | دالة |
 | `دوك_يوتيلز_ترانسفورمس_ميسك_رد_نداء` | `docutils.transforms.misc.CallBack` | دالة |
 | `دوك_يوتيلز_ترانسفورمس_ميسك_رد_نداء_ابلي` | `docutils.transforms.misc.CallBack.apply` | دالة |
 | `دوك_يوتيلز_ترانسفورمس_ميسك_كلاس_اتريبوت` | `docutils.transforms.misc.ClassAttribute` | دالة |
@@ -776,12 +773,10 @@ pip install docutils
 | `دوك_يوتيلز_نوديس_دوسينفو` | `docutils.nodes.docinfo` | دالة |
 | `دوك_يوتيلز_نوديس_دوكتيست_بلوك` | `docutils.nodes.doctest_block` | دالة |
 | `دوك_يوتيلز_نوديس_دوكومينت` | `docutils.nodes.document` | دالة |
-| `دوك_يوتيلز_نوديس_دوكومينت_إنشاء_يد` | `docutils.nodes.document.create_id` | دالة |
 | `دوك_يوتيلز_نوديس_دوكومينت_اسدوم` | `docutils.nodes.document.asdom` | دالة |
 | `دوك_يوتيلز_نوديس_دوكومينت_انسخ` | `docutils.nodes.document.copy` | دالة |
 | `دوك_يوتيلز_نوديس_دوكومينت_جلب_ديكوراتيون` | `docutils.nodes.document.get_decoration` | دالة |
 | `دوك_يوتيلز_نوديس_دوكومينت_ضبط_اسم_يد_طبّق` | `docutils.nodes.document.set_name_id_map` | دالة |
-| `دوك_يوتيلز_نوديس_دوكومينت_ضبط_دوبليكات_اسم` | `docutils.nodes.document.set_duplicate_name` | دالة |
 | `دوك_يوتيلز_نوديس_دوكومينت_ضبط_يد` | `docutils.nodes.document.set_id` | دالة |
 | `دوك_يوتيلز_نوديس_دوكومينت_نوت_انونيماوس_تارجيت` | `docutils.nodes.document.note_anonymous_target` | دالة |
 | `دوك_يوتيلز_نوديس_دوكومينت_نوت_اوتوفوتنوت` | `docutils.nodes.document.note_autofootnote` | دالة |
@@ -800,7 +795,6 @@ pip install docutils
 | `دوك_يوتيلز_نوديس_دوكومينت_نوت_سيمبول_فوتنوت_ريف` | `docutils.nodes.document.note_symbol_footnote_ref` | دالة |
 | `دوك_يوتيلز_نوديس_دوكومينت_نوت_فوتنوت` | `docutils.nodes.document.note_footnote` | دالة |
 | `دوك_يوتيلز_نوديس_دوكومينت_نوت_فوتنوت_ريف` | `docutils.nodes.document.note_footnote_ref` | دالة |
-| `دوك_يوتيلز_نوديس_دوكومينت_نوت_ناميس` | `docutils.nodes.document.note_names` | دالة |
 | `دوك_يوتيلز_نوديس_دوكومينت_نوت_يكسبليسيت_تارجيت` | `docutils.nodes.document.note_explicit_target` | دالة |
 | `دوك_يوتيلز_نوديس_دوكومينت_نوت_يمبليسيت_تارجيت` | `docutils.nodes.document.note_implicit_target` | دالة |
 | `دوك_يوتيلز_نوديس_دوكومينت_نوت_ينديريكت_تارجيت` | `docutils.nodes.document.note_indirect_target` | دالة |
@@ -2388,7 +2382,6 @@ pip install docutils
 | `دوك_يوتيلز_بارسيرس_رست_ستاتيس_TYPE_تشيكينج` | `docutils.parsers.rst.states.TYPE_CHECKING` | ثابت |
 | `دوك_يوتيلز_بارسيرس_رست_لانجواجيس_TYPE_تشيكينج` | `docutils.parsers.rst.languages.TYPE_CHECKING` | ثابت |
 | `دوك_يوتيلز_ريديرس_TYPE_تشيكينج` | `docutils.readers.TYPE_CHECKING` | ثابت |
-| `دوك_يوتيلز_ريديرس_ستاندالون_TYPE_تشيكينج` | `docutils.readers.standalone.TYPE_CHECKING` | ثابت |
 | `دوك_يوتيلز_فرونتيند_TYPE_تشيكينج` | `docutils.frontend.TYPE_CHECKING` | ثابت |
 | `دوك_يوتيلز_فرونتيند_سوبريس_HELP` | `docutils.frontend.SUPPRESS_HELP` | ثابت |
 | `دوك_يوتيلز_كور_TYPE_تشيكينج` | `docutils.core.TYPE_CHECKING` | ثابت |
