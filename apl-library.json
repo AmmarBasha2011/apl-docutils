@@ -1,18 +1,19 @@
 {
-  "name": "docutils",
-  "version": "1.0.0",
-  "title": "مكتبة docutils للغة APL",
-  "description": "معالجة reStructuredText. كلمات عربية للغة APL تلف حزمة docutils.",
-  "entry": "docutils_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "docutils"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "docutils"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-docutils"
+ "name": "docutils",
+ "version": "1.0.0",
+ "title": "مكتبة docutils للغة APL",
+ "description": "معالجة reStructuredText. كلمات عربية للغة APL تلف حزمة docutils.",
+ "entry": "docutils_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "docutils"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "docutils"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-docutils",
+ "package": "docutils"
 }
